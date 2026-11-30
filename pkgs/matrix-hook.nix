@@ -1,4 +1,4 @@
-{ buildGoModule, lib, vendorHash ? "sha256-6LM/WHoh8Z1VmZoIzHZabCdCMmZ9zcRunIsFrw5dVRk=" }:
+{ buildGoModule, lib, vendorHash ? "sha256-t322+PU9Z4Zp/qE8Fh3lGIV54I3J3j9ZQbnK6bLA1vg=" }:
 
 buildGoModule {
   pname = "matrix-hook";
